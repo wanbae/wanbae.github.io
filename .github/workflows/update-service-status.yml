@@ -43,10 +43,10 @@ jobs:
               {
                 "name": "Reserve Camping",
                 "icon": "🏕️",
-                "url": "https://camping.proudeng.com",
+                "url": "https://camp.proudeng.com",
                 "description": "캠핑장 예약 알림 서비스",
-                "status": "$(curl -sSL -o /dev/null -w '%{http_code}' --max-time 10 https://camping.proudeng.com || echo '000')",
-                "response_time": "$(curl -sSL -o /dev/null -w '%{time_total}' --max-time 10 https://camping.proudeng.com || echo '0')",
+                "status": "$(curl -sSL -o /dev/null -w '%{http_code}' --max-time 10 https://camp.proudeng.com || echo '000')",
+                "response_time": "$(curl -sSL -o /dev/null -w '%{time_total}' --max-time 10 https://camp.proudeng.com || echo '0')",
                 "last_check": "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
               }
             ]
