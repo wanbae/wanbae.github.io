@@ -16,7 +16,7 @@ const SERVICES = [
     {
         name: 'Reserve Camping',
         icon: '🏕️',
-        url: 'https://camping.proudeng.com',
+        url: 'https://camp.proudeng.com',
         description: '캠핑장 예약 알림 서비스'
     },
     {
