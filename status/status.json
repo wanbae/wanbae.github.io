@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T20:57:29Z",
+  "updated": "2026-12-29T01:53:49Z",
   "services": [
     {
       "name": "ChargeBook",
@@ -7,8 +7,8 @@
       "url": "https://ev.proudeng.com",
       "description": "전기차 충전 관리 시스템",
       "status": "200",
-      "response_time": "0.621899",
-      "last_check": "2026-12-28T20:57:30Z"
+      "response_time": "0.770115",
+      "last_check": "2026-12-29T01:53:51Z"
     },
     {
       "name": "Proud English",
@@ -16,17 +16,17 @@
       "url": "https://audio.proudeng.com",
       "description": "영어 학습 오디오 스트리밍",
       "status": "200",
-      "response_time": "0.820076",
-      "last_check": "2026-12-28T20:57:32Z"
+      "response_time": "0.485599",
+      "last_check": "2026-12-29T01:53:53Z"
     },
     {
       "name": "Reserve Camping",
       "icon": "🏕️",
-      "url": "https://camping.proudeng.com",
+      "url": "https://camp.proudeng.com",
       "description": "캠핑장 예약 알림 서비스",
-      "status": "525",
-      "response_time": "0.362300",
-      "last_check": "2026-12-28T20:57:33Z"
+      "status": "200",
+      "response_time": "1.027471",
+      "last_check": "2026-12-29T01:53:55Z"
     }
   ]
 }
